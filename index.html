@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Досье: Recu (@Skitsogma) — прожарка</title>
+<style>
+:root{--bg:#0a0a0f;--card:#12121a;--fire:#ff3333;--gold:#ffb347;--text:#e8e8e8;--muted:#888;--mono:'Courier New',monospace}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:var(--bg);color:var(--text);line-height:1.65}
+a{color:var(--fire)}
+nav.toc{position:sticky;top:0;z-index:99;background:#0a0a0fee;border-bottom:1px solid #333;padding:.6rem 1rem;overflow-x:auto;white-space:nowrap;font-size:.85rem}
+nav.toc a{margin-right:1rem;text-decoration:none;color:var(--gold)}
+.hero{padding:3rem 1.5rem 2rem;text-align:center;background:linear-gradient(180deg,#1a0505 0%,var(--bg) 100%);border-bottom:2px solid var(--fire)}
+.hero h1{font-size:2.4rem;color:var(--fire);text-shadow:0 0 30px #ff000066}
+.hero .tagline{font-size:1.2rem;color:var(--gold);margin:1rem auto;max-width:700px;font-style:italic}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:.8rem;max-width:900px;margin:1.5rem auto;padding:0 1rem}
+.stat{background:var(--card);border:1px solid #333;border-radius:8px;padding:1rem;text-align:center}
+.stat .num{font-family:var(--mono);font-size:1.6rem;color:var(--fire);font-weight:bold}
+.stat .lbl{font-size:.75rem;color:var(--muted);margin-top:.3rem}
+section{max-width:900px;margin:0 auto;padding:2rem 1.5rem}
+section h2{color:var(--fire);font-size:1.5rem;margin-bottom:1rem;padding-bottom:.5rem;border-bottom:1px solid #333}
+.card{background:var(--card);border:1px solid #2a2a2a;border-radius:8px;padding:1.2rem;margin-bottom:1rem}
+.card.roast h3{color:var(--gold);margin-bottom:.5rem}
+.card.roast p{font-size:.95rem}
+.plot-twist{background:#1a0a0a;border-left:4px solid var(--fire);padding:1rem;margin:1rem 0}
+.contra{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+@media(max-width:600px){.contra{grid-template-columns:1fr}}
+.contra .side{padding:1rem;border-radius:8px}
+.contra .a{background:#0a1a0a;border:1px solid #2a4}
+.contra .b{background:#1a0a0a;border:1px solid #a42}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin:1rem 0}
+.chip{background:#1a1a2a;border:1px solid #444;padding:.3rem .7rem;border-radius:20px;font-family:var(--mono);font-size:.8rem}
+.chip b{color:var(--fire)}
+.lex-table{width:100%;border-collapse:collapse;font-family:var(--mono);font-size:.85rem}
+.lex-table th,.lex-table td{border:1px solid #333;padding:.4rem .6rem;text-align:left}
+.lex-table th{background:#1a1a1a;color:var(--gold)}
+.quote{border-left:3px solid #444;padding:.6rem 1rem;margin:.5rem 0;background:#0d0d14}
+.quote .meta{font-family:var(--mono);font-size:.72rem;color:var(--muted)}
+.quote .text{margin:.3rem 0;font-size:.9rem}
+.quote .roast-note{font-size:.78rem;color:var(--gold);font-style:italic}
+.bar-chart{display:flex;align-items:flex-end;gap:3px;height:80px;margin:1rem 0}
+.bar{background:var(--fire);min-width:8px;border-radius:2px 2px 0 0;flex:1;position:relative}
+.bar span{position:absolute;bottom:-18px;left:50%;transform:translateX(-50%);font-size:.6rem;color:var(--muted);font-family:var(--mono)}
+.cringe-bar{margin:.5rem 0}
+.cringe-bar .label{display:flex;justify-content:space-between;font-size:.85rem}
+.cringe-bar .track{background:#222;height:12px;border-radius:6px;margin-top:4px}
+.cringe-bar .fill{height:100%;border-radius:6px;background:linear-gradient(90deg,var(--gold),var(--fire))}
+.verdict{background:#1a0505;border:2px solid var(--fire);padding:1.5rem;border-radius:8px}
+.verdict p{margin-bottom:1rem}
+footer{text-align:center;padding:2rem;color:var(--muted);font-size:.75rem;border-top:1px solid #222}
+.banner{background:var(--fire);color:#000;text-align:center;padding:.5rem;font-weight:bold;font-family:var(--mono)}
+</style>
+</head>
+<body>
+<div class="banner">⚠️ ДОСЬЕ КЛАССИФИЦИРОВАНО — 1442 СООБЩЕНИЯ ИЗ @LadaMalovaChat ⚠️</div>
+<nav class="toc">
+<a href="#hero">Hero</a><a href="#twist">Plot twist</a><a href="#roast">Прожарка</a><a href="#split">Split</a>
+<a href="#themes">Темы</a><a href="#lex">Лексикон</a><a href="#templates">Шаблоны</a><a href="#contra">Противоречия</a>
+<a href="#case">Case study</a><a href="#quotes">Цитатник</a><a href="#activity">Активность</a><a href="#cringe">Кринж</a><a href="#verdict">Вердикт</a>
+</nav>
+
+<div class="hero" id="hero">
+<h1>Recu / @Skitsogma</h1>
+<p style="color:var(--muted);font-family:var(--mono)">ID 7434487341 · «мили маленьки домик» · июнь 2025 — июнь 2026</p>
+<p class="tagline">«Православный патриот, который пересылает ваши комменты в анонимный бар 2ch, доктор наук по метадону и главный враг человека аккаунта старого говноеда двачера дарта вукуслава»</p>
+<div class="stats">
+<div class="stat"><div class="num">1442</div><div class="lbl">сообщений (текст)</div></div>
+<div class="stat"><div class="num">87%</div><div class="lbl">reply rate — не может молчать</div></div>
+<div class="stat"><div class="num">×72</div><div class="lbl">«лада» в top words</div></div>
+<div class="stat"><div class="num">×41</div><div class="lbl">«трап»</div></div>
+<div class="stat"><div class="num">×22</div><div class="lbl">«дарт вукуслав»</div></div>
+<div class="stat"><div class="num">×18</div><div class="lbl">«метадон»</div></div>
+<div class="stat"><div class="num">337</div><div class="lbl">сообщений в субботу (peak)</div></div>
+<div class="stat"><div class="num">66</div><div class="lbl">символов в среднем — микро-hot takes</div></div>
+</div>
+</div>
+
+<section id="twist">
+<h2>📊 Plot twist / резюме</h2>
+<div class="plot-twist">
+<p><strong>Один чат — вся личность?</strong> У нас только @LadaMalovaChat: 1442 сообщения за год. Это не полный экспорт аккаунта — где-то ещё сидит «анонимный бар 2ch», «мясобаза», «клуб покупателей» и куча забаненных акков у самой Лады. Но даже этой «витрины» хватило, чтобы собрать dossier уровня «психиатр на стажировке».</p>
+<p>Recu — последнее сообщение в чате <em>буквально сегодня</em>: «Его зовут по настоящему — человек аккаунт старый говноед двачer дарт вукуслав». Чат из 205 человек держится на одном фанате стримера и его войне с @iowaawoi.</p>
+</div>
+</section>
+
+<section id="roast">
+<h2>🔥 Прожарка (15+ пунктов)</h2>
+<div class="card roast"><h3>Фанатка с докторской по метадону</h3><p>72 упоминания «лады» и 18 «метадона» в одном корpus — это не интерес к человеку, а монomaniacal ERP с наркологическим модом. Он знает разницу между IV-метадоном и сиропом лучше, чем разницу между «натурал» и «хочу лизать трапика».</p></div>
+<div class="card roast"><h3>Сливщик, который сам себя сдал</h3><p>Дословно: «То, что я пересылал ваши комменты отсюда в канал анонимный бар 2ch — это вообще ничего не значит.» Spoiler: значит. Потом жалуется, что кто-то сливает его же пересылки в анонимку.</p></div>
+<div class="card roast"><h3>Reply rate 87% — социальный DDOS</h3><p>1256 из 1442 сообщений — ответы. Recu не участвует в чате, он его допрашивает. «Кстати, ты трапик или нет» — opening line October 2025, и дальше только глубже.</p></div>
+<div class="card roast"><h3>«Я натурал» speedrun any%</h3><p>«Я натурал и я люблю милых трапиков» → «Я хочу лизать трапика» → «Кстати @SanctumSimulacrum няшный трапик. Я ни на что не намекаю». Намекает.</p></div>
+<div class="card roast"><h3>Nemesis MMO: дарт вукуслав</h3><p>22× «дарт вукуслав», 15× «говноед», 17× «двачer». Клавиатура подсказывает полное имя врага. Это не ссора — это liturgy.</p></div>
+<div class="card roast"><h3>Православный Z-copypasta bot</h3><p>Май 2026: ASCII-art ZOV + «Слава Богу Z» ×20 в одном сообщении. Христианство, патриотизм и emoji-спam в одном macro — liturgical malware.</p></div>
+<div class="card roast"><h3>IQ-расследование из головы</h3><p>Wall of text про IQ мохаммедов «65137 и 22000 человек» — classic «исторический факт» без ссылки, зато с выводом про «лёгкую умственную отсталость».</p></div>
+<div class="card roast"><h3>Инцест-теория за 30 минут</h3><p>«Инцест плох только среди разнополых» → «в порно нет инцеста, это актёры» → «эй, трап, это незаконно!» — moral philosophy как Twitch chat.</p></div>
+<div class="card roast"><h3>Двачер origin story для Лады</h3><p>Выдуманная «сходка двачеров» с принуждением детей к IV-наркотикам «примерно в 2010» — fanfiction уровня «я слышал от слышавшего».</p></div>
+<div class="card roast"><h3>Мультiboxing paranoia</h3><p>«А почему тогда лада проголосовала со всех своих аккаунтов?» — проецирует свои альты на объект культа. Сам: «У лады на канале все мои акки забанили».</p></div>
+<div class="card roast"><h3>Детективный налоксон-noir</h3><p>500 слов про @ne_smotree, который «под покровом ночи» подкладывает налоксон в ампулу метадона, кормит собак колбасой и засовывает колбасу в трапа. Oscar-worthy.</p></div>
+<div class="card roast"><h3>Богдан fanfic</h3><p>Поэма про трапа Богдана, ладу, «село Большое Дышло» и «трапик Ева в морге». Literature major dropped out and joined Telegram.</p></div>
+<div class="card roast"><h3>«Дайте админку» democracy</h3><p>Требует админку, сливает в 2ch, зовёт всех шизоидами, если реплаят — и называет себя «скорее ближе к правым». Политический compass: broken.</p></div>
+<div class="card roast"><h3>Wholesome → hate pipeline</h3><p>«Милая кисонька» в 18:50, «ненавижу пидорасов, выебать в жопу» в другой день. Split personality не баг — фича.</p></div>
+<div class="card roast"><h3>Субботний doomscroller</h3><p>337 сообщений по субботам — peak. Это не «активный участник», это человек без weekend plans, кроме Лады и трапов.</p></div>
+<div class="card roast"><h3>Последнее слово — macro insult</h3><p>9 июня 2026, last message in chat: full nemesis title card. Career arc complete.</p></div>
+<div class="card roast"><h3>Trap census officer</h3><p>41× «трап» — он не transphobe, он transphobe with a spreadsheet. «А ты трап?» — его «как дела?»</p></div>
+<div class="card roast"><h3>Ex-addict flex → narco consultant</h3><p>«5-6 лет как не торчу. Хотя тут все достать легко» — recovery speedrun any%, commentary enabled.</p></div>
+
+</section>
+
+<section id="split">
+<h2>🎭 Контент-машина / split personality</h2>
+<div class="card">
+<p><strong>~40%</strong> — Лада/трапы/метадон gossip (ERP чата)</p>
+<p><strong>~25%</strong> — reply-spam и микро-реакции («ок», «да», «почему?»)</p>
+<p><strong>~15%</strong> — патриот/ZOV/religious macro</p>
+<p><strong>~10%</strong> — nemesis warfare (dart vukoslav)</p>
+<p><strong>~10%</strong> — wholesome glitch + random Wikipedia dumps</p>
+<p style="margin-top:1rem;color:var(--gold)">Два Recu в одном аккаунте: «я против расизма и палестинского биомусора» vs wall of text про IQ мохаммедов. «Православный патриот» vs «я хочу лизать трапика».</p>
+</div>
+</section>
+
+<section id="themes">
+<h2>📌 Темы (с доказательствами)</h2>
+<div class="card"><h3>Лада-культ</h3><p>Не фан — stalker with lore. Знает про «молекулы воздуха после укола спидов», мультiboxing на голосованиях, «деанон за 70 рублей в жеке». Цитата: «Никогда не спрашивай у мужчины зарплату, у женщины возраст, у лады — откуда деньги на метадон и кто гуляет с Шипом».</p></div>
+<div class="card"><h3>Нарко-Wikipedia</h3><p>Лекции про метадон, героин, соль, маковую соломку «на раз ширку приготовить». «Героин безопаснее в этом плане» — medical advice from guy who «5-6 лет не торчу».</p></div>
+<div class="card"><h3>2ch pipeline</h3><p>anonus2ch, пересылки, «люблю анонимно всякие гадости писать». Snitch who snitches about being snitched.</p></div>
+<div class="card"><h3>Vendetta vs @iowaawoi</h3><p>Май-июнь 2026 — full war. Title card: «человек аккаунт старый говноед двачer дарт vukoslav». Keyboard autocomplete enabled.</p></div>
+</section>
+
+<section id="lex">
+<h2>📖 Лексикон</h2>
+<div class="chips">
+<span class="chip"><b>72</b> лада</span>
+<span class="chip"><b>41</b> спасибо</span>
+<span class="chip"><b>34</b> почему</span>
+<span class="chip"><b>32</b> vvv</span>
+<span class="chip"><b>30</b> человек</span>
+<span class="chip"><b>30</b> тебе</span>
+<span class="chip"><b>27</b> богу</span>
+<span class="chip"><b>26</b> zov</span>
+<span class="chip"><b>26</b> храни</span>
+<span class="chip"><b>23</b> знаю</span>
+<span class="chip"><b>22</b> лады</span>
+<span class="chip"><b>22</b> аккаунт</span>
+<span class="chip"><b>22</b> дарт</span>
+<span class="chip"><b>22</b> вукуслав</span>
+<span class="chip"><b>21</b> такое</span>
+<span class="chip"><b>20</b> лет</span>
+<span class="chip"><b>20</b> русский</span>
+<span class="chip"><b>19</b> могу</span>
+<span class="chip"><b>19</b> слава</span>
+<span class="chip"><b>18</b> россия</span>
+<span class="chip"><b>18</b> zzz</span>
+<span class="chip"><b>17</b> могут</span>
+<span class="chip"><b>17</b> понял</span>
+<span class="chip"><b>16</b> православный</span>
+<span class="chip"><b>16</b> топ</span>
+</div>
+<table class="lex-table"><tr><th>Слово</th><th>×</th><th>Roast-интерпретация</th></tr>
+<tr><td>лада</td><td>72</td><td>Единственный бог чата</td></tr>
+<tr><td>трап</td><td>41</td><td>Fetish census</td></tr>
+<tr><td>спасибо</td><td>41</td><td>Wholesome camouflage</td></tr>
+<tr><td>vvv/zzz/zov</td><td>108</td><td>Patriot macro fuel</td></tr>
+<tr><td>метадон</td><td>18</td><td>PhD thesis topic</td></tr>
+<tr><td>говноед/двачer</td><td>31</td><td>Nemesis brand kit</td></tr>
+<tr><td>аккаунт</td><td>26</td><td>Alt paranoia</td></tr>
+<tr><td>храни</td><td>42</td><td>Angel spam prefix</td></tr>
+</table>
+</section>
+
+<section id="templates">
+<h2>📋 Шаблоны / copy-paste</h2>
+<div class="card"><h3>Nemesis macro</h3><pre style="font-family:var(--mono);font-size:.8rem;white-space:pre-wrap;color:#aaa">человек аккаунт старый говноед двачer дарт vukoslav</pre><p>Используется как greeting, insult, keyboard suggestion, и epitaph.</p></div>
+<div class="card"><h3>Anti-reply shield</h3><pre style="font-family:var(--mono);font-size:.8rem;color:#aaa">Не реплай мне шизоид человек аккаунт старый говноед двачer дарт vukoslav</pre><p>×3+ — macro на отказ от диалога, который сам провоцирует диалог.</p></div>
+<div class="card"><h3>ZOV liturgy</h3><pre style="font-family:var(--mono);font-size:.75rem;white-space:pre-wrap;color:#aaa">Слава Богу Z🙏❤️СЛАВА Z🙏❤️АНГЕЛА ХРАНИТЕЛЯ Z КАЖДОМУ ИЗ ВАС🙏❤️... [×6 loop] + ASCII ZOV</pre></div>
+<div class="card"><h3>2ch disclaimer</h3><pre style="font-family:var(--mono);font-size:.8rem;color:#aaa">То, что я пересылал ваши комменты отсюда в канал "анонимный бар 2ch" — это вообще ничего не значит.</pre></div>
+</section>
+
+<section id="contra">
+<h2>⚡ Противоречия</h2>
+<div class="contra">
+<div class="side a"><strong>«Я натурал»</strong><br>«Я натурал и я люблю милых трапиков»<br>«Я хочу лизать трапика»</div>
+<div class="side b"><strong>«Просто мне нраффки трапики»</strong><br>Oct 2025: «Кстати, ты трапик или нет»<br>Jan 2026: «Кстати @SanctumSimulacrum няшный трапик»</div>
+</div>
+<div class="contra" style="margin-top:1rem">
+<div class="side a"><strong>Православный патриот</strong><br>«Я русский православный патриот»<br>ZOV ASCII spam + «ангела хранителя Z»</div>
+<div class="side b"><strong>Same week</strong><br>«Я своего рода гинеколог. Скинь фото вагинай»<br>«Ненавижу пидорасов! Выебать в жопу!»</div>
+</div>
+<div class="contra" style="margin-top:1rem">
+<div class="side a"><strong>Anti-racism</strong><br>«Я против расизма и палестинского биомусора»</div>
+<div class="side b"><strong>Same person</strong><br>65137-word IQ study: мохаммеды ~76 IQ = «лёгкая умственная отсталость»</div>
+</div>
+</section>
+
+<section id="case">
+<h2>🔬 Case study: война с @iowaawoi</h2>
+<div class="card">
+<p><strong>30 мая — 9 июня 2026:</strong> ~40 сообщений dedicated to «человек аккаунт дарт vukoslav». Escalation: от «самый душный» до «какашкопоедатель и навозokushатель» до «я принимаю твои извинения» (он не извинялся).</p>
+<p>Pattern: nemesis posts → Recu copy-pastes full title → «не реплай мне шизоид» → replying anyway → «клавиатура подсказывает человек аккаунт старый говноед двачer дарт vukoslav».</p>
+<p>Denial arc: «Zerosu и @iowaawoi — не мои аккаунты» while fighting alt accusations. Projection olympics.</p>
+</div>
+</section>
+
+<section id="quotes">
+<h2>💬 Цитатник — extended cut</h2>
+<h3 style="color:var(--gold);margin:1.5rem 0 .5rem">🕌 Лада-культ / obsession</h3>
+<div class="quote"><div class="meta">2025-08-30 · @LadaMalovaChat</div><div class="text">Ну это логично - лада зечка, поэтому для нее важно что там думает смотрящий. И если в глазах смотрящего по камере красота - то это, наверное, хорошо</div><div class="roast-note">→ Фанатка, которая называет объект культa «зечкой» и «шлюхой» в одном дыхании.</div></div>
+<div class="quote"><div class="meta">2025-10-06 · @LadaMalovaChat</div><div class="text">Смотрите что про ладиного шипа пишут живодёры</div><div class="roast-note">→ Фанатка, которая называет объект культa «зечкой» и «шлюхой» в одном дыхании.</div></div>
+<div class="quote"><div class="meta">2025-10-06 · @LadaMalovaChat</div><div class="text">Про нее и лада чета писала</div><div class="roast-note">→ Фанатка, которая называет объект культa «зечкой» и «шлюхой» в одном дыхании.</div></div>
+<div class="quote"><div class="meta">2025-10-06 · @LadaMalovaChat</div><div class="text">Лада легковес, ей одного удара хватит чтобы лечь</div><div class="roast-note">→ Фанатка, которая называет объект культa «зечкой» и «шлюхой» в одном дыхании.</div></div>
+<div class="quote"><div class="meta">2025-10-07 · @LadaMalovaChat</div><div class="text">Все просто. 25 лет - взрослая тетка. 29, если лада - то юная нимфетка того же возраста.</div><div class="roast-note">→ Фанатка, которая называет объект культa «зечкой» и «шлюхой» в одном дыхании.</div></div>
+<div class="quote"><div class="meta">2025-10-07 · @LadaMalovaChat</div><div class="text">Лада говорила, что видит молекулы в воздухе, ну, типа мушки такие прозрачные. Особенно хорошо заметны молекулы воздуха после укола спидов. И это в возрасте 17-18 лет.</div><div class="roast-note">→ Фанатка, которая называет объект культa «зечкой» и «шлюхой» в одном дыхании.</div></div>
+<div class="quote"><div class="meta">2025-10-21 · @LadaMalovaChat</div><div class="text">А почему тогда лада проголосовала со всех своих аккаунтов за первый пункт? Почему?</div><div class="roast-note">→ Фанатка, которая называет объект культa «зечкой» и «шлюхой» в одном дыхании.</div></div>
+<div class="quote"><div class="meta">2025-10-23 · @LadaMalovaChat</div><div class="text">Никакого отношения к ИНТЕЛу Лада не имеет, мне кажется</div><div class="roast-note">→ Фанатка, которая называет объект культa «зечкой» и «шлюхой» в одном дыхании.</div></div>
+<div class="quote"><div class="meta">2025-10-30 · @LadaMalovaChat</div><div class="text">Дания. Люди с именем Мохаммед имеют самый низкий IQ.
+
+Исследование проводилось министерством обороны Дании, среди призывников. В исследовании учитывались данные двух групп численностью 65137 и 22000 человек. Средний возраст тестируемых 20 лет, большая часть мужчины, женщин очень мало. 
+
+Группа с европейскими именами показала самые высокие показа...</div><div class="roast-note">→ Фанатка, которая называет объект культa «зечкой» и «шлюхой» в одном дыхании.</div></div>
+<div class="quote"><div class="meta">2025-11-15 · @LadaMalovaChat</div><div class="text">Теперь понятно чем Лада ее так привлекла.</div><div class="roast-note">→ Фанатка, которая называет объект культa «зечкой» и «шлюхой» в одном дыхании.</div></div>
+<div class="quote"><div class="meta">2025-11-15 · @LadaMalovaChat</div><div class="text">Может он просто хочет пожилую, как Лада?</div><div class="roast-note">→ Фанатка, которая называет объект культa «зечкой» и «шлюхой» в одном дыхании.</div></div>
+<div class="quote"><div class="meta">2025-11-16 · @LadaMalovaChat</div><div class="text">Это не то что вы подумали! Это термопаста! Лада собирает суперкомпьютеры из чипов Эль Брус. Возможно</div><div class="roast-note">→ Фанатка, которая называет объект культa «зечкой» и «шлюхой» в одном дыхании.</div></div>
+<h3 style="color:var(--gold);margin:1.5rem 0 .5rem">💩 Трапы / «я натурал»</h3>
+<div class="quote"><div class="meta">2025-10-06 · @LadaMalovaChat</div><div class="text">Кстати, ты трапик или нет</div><div class="roast-note">→ «Натурал», который хочет лизать трапиков — классика split personality.</div></div>
+<div class="quote"><div class="meta">2025-10-06 · @LadaMalovaChat</div><div class="text">Просто мне нраффки трапики</div><div class="roast-note">→ «Натурал», который хочет лизать трапиков — классика split personality.</div></div>
+<div class="quote"><div class="meta">2025-10-30 · @LadaMalovaChat</div><div class="text">Эй, трап, это незаконно!</div><div class="roast-note">→ «Натурал», который хочет лизать трапиков — классика split personality.</div></div>
+<div class="quote"><div class="meta">2025-11-14 · @LadaMalovaChat</div><div class="text">Ещё Трампа выбрали случайно ... Наверняка голосовали за трапа, просто в букве ошиблись</div><div class="roast-note">→ «Натурал», который хочет лизать трапиков — классика split personality.</div></div>
+<div class="quote"><div class="meta">2025-11-15 · @LadaMalovaChat</div><div class="text">Может ещё и расписку прошлого трапа в качестве улики добавит.</div><div class="roast-note">→ «Натурал», который хочет лизать трапиков — классика split personality.</div></div>
+<div class="quote"><div class="meta">2025-11-16 · @LadaMalovaChat</div><div class="text">Но все равно трап</div><div class="roast-note">→ «Натурал», который хочет лизать трапиков — классика split personality.</div></div>
+<div class="quote"><div class="meta">2025-11-17 · @LadaMalovaChat</div><div class="text">Обычно трапы менее психически стабильны</div><div class="roast-note">→ «Натурал», который хочет лизать трапиков — классика split personality.</div></div>
+<div class="quote"><div class="meta">2025-11-19 · @LadaMalovaChat</div><div class="text">Переделайте на ладу и трапов</div><div class="roast-note">→ «Натурал», который хочет лизать трапиков — классика split personality.</div></div>
+<div class="quote"><div class="meta">2025-11-29 · @LadaMalovaChat</div><div class="text">Этот человек и есть ее знаменитый трап, которого трахают за деньги, а фистингуют бесплатно? Странно, я думал он более женственно выглядит. А он лысый, усатый..</div><div class="roast-note">→ «Натурал», который хочет лизать трапиков — классика split personality.</div></div>
+<div class="quote"><div class="meta">2025-12-05 · @LadaMalovaChat</div><div class="text">Я натурал и я люблю милых трапиков</div><div class="roast-note">→ «Натурал», который хочет лизать трапиков — классика split personality.</div></div>
+<div class="quote"><div class="meta">2025-12-21 · @LadaMalovaChat</div><div class="text">А ещё говорили что он (трап) тупой.. нет, оказался поумнее многих</div><div class="roast-note">→ «Натурал», который хочет лизать трапиков — классика split personality.</div></div>
+<div class="quote"><div class="meta">2025-12-21 · @LadaMalovaChat</div><div class="text">Будет с трапом Фридрихом (у которого некрасивые сиськи и ебало)</div><div class="roast-note">→ «Натурал», который хочет лизать трапиков — классика split personality.</div></div>
+<h3 style="color:var(--gold);margin:1.5rem 0 .5rem">🎤 Vendetta: дарт вукуслав</h3>
+<div class="quote"><div class="meta">2026-05-09 · @LadaMalovaChat</div><div class="text">Он русофоб, а я, как православный русский патриот - такого не переношу! Хватит тут захохольных подпиндосников типа @iowaawoi</div><div class="roast-note">→ Макрос оскорбления длиннее некоторых его собственных мыслей.</div></div>
+<div class="quote"><div class="meta">2026-05-09 · @LadaMalovaChat</div><div class="text">Это @iowaawoi ? Я так и сказал, что он таковой</div><div class="roast-note">→ Макрос оскорбления длиннее некоторых его собственных мыслей.</div></div>
+<div class="quote"><div class="meta">2026-05-30 · @LadaMalovaChat</div><div class="text">Самый душный тут некто человек аккаунт дарт вукуслав</div><div class="roast-note">→ Макрос оскорбления длиннее некоторых его собственных мыслей.</div></div>
+<div class="quote"><div class="meta">2026-05-30 · @LadaMalovaChat</div><div class="text">И напишут на твоей могиле: &quot;тут покоится человек аккаунт дарт вукуслав&quot;</div><div class="roast-note">→ Макрос оскорбления длиннее некоторых его собственных мыслей.</div></div>
+<div class="quote"><div class="meta">2026-05-30 · @LadaMalovaChat</div><div class="text">человек аккаунт дарт вукуслав, что ты хочешь сказать этим изображением?</div><div class="roast-note">→ Макрос оскорбления длиннее некоторых его собственных мыслей.</div></div>
+<div class="quote"><div class="meta">2026-05-30 · @LadaMalovaChat</div><div class="text">человек аккаунт дарт вукуслав, я вообще не понимаю о чем ты? Это про каких-то маньяков штоле? Мне это неинтересно</div><div class="roast-note">→ Макрос оскорбления длиннее некоторых его собственных мыслей.</div></div>
+<div class="quote"><div class="meta">2026-05-30 · @LadaMalovaChat</div><div class="text">человек аккаунт дарт вукуслав любит такие смотреть</div><div class="roast-note">→ Макрос оскорбления длиннее некоторых его собственных мыслей.</div></div>
+<div class="quote"><div class="meta">2026-05-30 · @LadaMalovaChat</div><div class="text">Его зовут человек аккаунт дарт вукуслав</div><div class="roast-note">→ Макрос оскорбления длиннее некоторых его собственных мыслей.</div></div>
+<div class="quote"><div class="meta">2026-06-02 · @LadaMalovaChat</div><div class="text">@iowaawoi Старый говноед двачер</div><div class="roast-note">→ Макрос оскорбления длиннее некоторых его собственных мыслей.</div></div>
+<div class="quote"><div class="meta">2026-06-02 · @LadaMalovaChat</div><div class="text">человек аккаунт дарт вукуслав, не пиши мне больше, ведь ты старый говноед двачер</div><div class="roast-note">→ Макрос оскорбления длиннее некоторых его собственных мыслей.</div></div>
+<div class="quote"><div class="meta">2026-06-02 · @LadaMalovaChat</div><div class="text">Напиши старому говноеду двачечу человеку аккаунту дарту вукуславу - @iowaawoi
+Он именно таковой</div><div class="roast-note">→ Макрос оскорбления длиннее некоторых его собственных мыслей.</div></div>
+<div class="quote"><div class="meta">2026-06-02 · @LadaMalovaChat</div><div class="text">А человек аккаунт старый говноед двачер дарт вукуслав вообще не моется, потому что он говноед двачер</div><div class="roast-note">→ Макрос оскорбления длиннее некоторых его собственных мыслей.</div></div>
+<h3 style="color:var(--gold);margin:1.5rem 0 .5rem">🗳️ Патриот / ZOV</h3>
+<div class="quote"><div class="meta">2025-10-06 · @LadaMalovaChat</div><div class="text">Она меня в свое к анале забанила уже давно</div><div class="roast-note">→ Православный Z-бой, который в том же чате просит сиськи.</div></div>
+<div class="quote"><div class="meta">2025-10-30 · @LadaMalovaChat</div><div class="text">Для примера: ОАЭ вынуждена импортировать инженеров, программистов, врачей со всего мира. У саудитов полно нефтедолларов, но своих специалистов вырастить не могут. Причина этого понятна.
+
+Пентагон давно занимается подготовкой саудовских военных пилотов и очень плохо оценивает качество арабских летчиков. В подготовке саудитов существуют неразрешим...</div><div class="roast-note">→ Православный Z-бой, который в том же чате просит сиськи.</div></div>
+<div class="quote"><div class="meta">2025-11-15 · @LadaMalovaChat</div><div class="text">Не хочет смывать свою женскую прелесть. Ну и косметику жалко</div><div class="roast-note">→ Православный Z-бой, который в том же чате просит сиськи.</div></div>
+<div class="quote"><div class="meta">2025-11-17 · @LadaMalovaChat</div><div class="text">Вижу свои посты🥹🥹</div><div class="roast-note">→ Православный Z-бой, который в том же чате просит сиськи.</div></div>
+<div class="quote"><div class="meta">2025-11-24 · @LadaMalovaChat</div><div class="text">В жидкости, которая выделялась во время сквирта, обнаружили мочевину, креатинин, мочевую кислоту и простатический специфический антиген. Из этих данных ученые сделали вывод, что сквирт — это непроизвольное выделение мочи во время сексуальной активности.
+
+Это исследование 
+ со стороны некоторых &quot;профессионалов в области  сквиртинга&quot;. Сквиртеры оп...</div><div class="roast-note">→ Православный Z-бой, который в том же чате просит сиськи.</div></div>
+<div class="quote"><div class="meta">2025-11-29 · @LadaMalovaChat</div><div class="text">У нас вместо химии в школе были уроки русофобии от Сороса</div><div class="roast-note">→ Православный Z-бой, который в том же чате просит сиськи.</div></div>
+<div class="quote"><div class="meta">2025-12-05 · @LadaMalovaChat</div><div class="text">Покажи позязя свой</div><div class="roast-note">→ Православный Z-бой, который в том же чате просит сиськи.</div></div>
+<div class="quote"><div class="meta">2025-12-13 · @LadaMalovaChat</div><div class="text">У меня нет своего канала. А ссылки где я админ давать не буду, слишком палевные правые паблики.</div><div class="roast-note">→ Православный Z-бой, который в том же чате просит сиськи.</div></div>
+<div class="quote"><div class="meta">2025-12-31 · @LadaMalovaChat</div><div class="text">На самом деле я когда узнал про эту практику, в Англии 18-19 века, прям вообще жутко было.
+У вас в России то получше, ну чем в Англии 18 века</div><div class="roast-note">→ Православный Z-бой, который в том же чате просит сиськи.</div></div>
+<div class="quote"><div class="meta">2025-12-31 · @LadaMalovaChat</div><div class="text">Наш великий нацлидер, законно избранный президент России и верховный главнокомандующий Владимир Владимирович Путин, ура! Главное стабильность, это самое важное</div><div class="roast-note">→ Православный Z-бой, который в том же чате просит сиськи.</div></div>
+<div class="quote"><div class="meta">2025-12-31 · @LadaMalovaChat</div><div class="text">Милая тяночка скинь свои няшные титечьки в честь прекрасного нового года 🥳</div><div class="roast-note">→ Православный Z-бой, который в том же чате просит сиськи.</div></div>
+<div class="quote"><div class="meta">2026-01-04 · @LadaMalovaChat</div><div class="text">Я своего рода учоный</div><div class="roast-note">→ Православный Z-бой, который в том же чате просит сиськи.</div></div>
+<h3 style="color:var(--gold);margin:1.5rem 0 .5rem">🕌 Теология speedrun</h3>
+<div class="quote"><div class="meta">2025-08-02 · @LadaMalovaChat</div><div class="text">Как и у любого животного, включая человека.</div><div class="roast-note">→ Теолог speedrun: от апостола Павла до «тор — это бублик».</div></div>
+<div class="quote"><div class="meta">2025-11-25 · @LadaMalovaChat</div><div class="text">А почему завидует-то? Точнее чему именно? Вроде не идеальной модельной внешности, ни богатства у конкурента нет, только молодость и некоторая поддержка разных людей..</div><div class="roast-note">→ Теолог speedrun: от апостола Павла до «тор — это бублик».</div></div>
+<div class="quote"><div class="meta">2026-01-04 · @LadaMalovaChat</div><div class="text">Может она использует молитвы для защиты, ну и по картам Таро определяет дни</div><div class="roast-note">→ Теолог speedrun: от апостола Павла до «тор — это бублик».</div></div>
+<div class="quote"><div class="meta">2026-01-17 · @LadaMalovaChat</div><div class="text">И чё? Я против любого угнетения, против фашизма, палестинского биомусора и расизма</div><div class="roast-note">→ Теолог speedrun: от апостола Павла до «тор — это бублик».</div></div>
+<div class="quote"><div class="meta">2026-03-25 · @LadaMalovaChat</div><div class="text">Великолепно, превосходно. Это хорошо когда богатый словарный запас. Кстати ее, балясину, не обязательно пипидастром обмахивать, поелику на оной пыль не удерживается</div><div class="roast-note">→ Теолог speedrun: от апостола Павла до «тор — это бублик».</div></div>
+<div class="quote"><div class="meta">2026-04-21 · @LadaMalovaChat</div><div class="text">Христианство и мусульманство - это иудейские секты. То есть есть основная вера - иудаизм, а есть ее варианты.</div><div class="roast-note">→ Теолог speedrun: от апостола Павла до «тор — это бублик».</div></div>
+<div class="quote"><div class="meta">2026-04-21 · @LadaMalovaChat</div><div class="text">Это список судей - от Иисуса Навина до разрушения скинии Завета в Силоме.
+Ты можешь открыть Тору, книга Сефер Шофтим - там они все указаны.
+ 
+Ну или воспользоваться &quot;христианской библией&quot; - это седьмая книга ветхого Завета - Книга Судей Израилевых</div><div class="roast-note">→ Теолог speedrun: от апостола Павла до «тор — это бублик».</div></div>
+<div class="quote"><div class="meta">2026-05-05 · @LadaMalovaChat</div><div class="text">Это все боты из укронацистского СМИ &quot;УНИАН&quot;, если я не ошибаюсь. В общем все члены бандеровской террористической банды, а некоторые - участники антисоветской группировки &quot;украинская жидомасонская сионистская группировка убивателей русских&quot; - или &quot;УЖСГУР&quot;</div><div class="roast-note">→ Теолог speedrun: от апостола Павла до «тор — это бублик».</div></div>
+<div class="quote"><div class="meta">2026-05-12 · @LadaMalovaChat</div><div class="text">Из Евангелий ясно, что Иисус имел репутацию еврейского раввина (Марка 14:45; Иоанна 1:38). Петр (в Марка 9:5) и Мария Магдалина (в Иоанна 20:16) называли Иисуса “Равви”. Более того, Никодим считал, что этот титул подходит Иисусу: “Равви! мы знаем, что Ты учитель, пришедший от Бога; ибо таких чудес, какие Ты творишь, никто не может творить, если ...</div><div class="roast-note">→ Теолог speedrun: от апостола Павла до «тор — это бублик».</div></div>
+<div class="quote"><div class="meta">2026-05-14 · @LadaMalovaChat</div><div class="text">Это не батюшка! Его разжаловали до того как он начал насиловать. Все батюшки пишут заявление от увольнении из христианства без даты и сдают в сейф епископу</div><div class="roast-note">→ Теолог speedrun: от апостола Павла до «тор — это бублик».</div></div>
+<div class="quote"><div class="meta">2026-05-19 · @LadaMalovaChat</div><div class="text">Иудей не может быть масоном, вообще-то. Масоны - по определению христиане.
+
+Но это так, просто чтобы ты знал. Я то ни тот ни другой.</div><div class="roast-note">→ Теолог speedrun: от апостола Павла до «тор — это бублик».</div></div>
+<div class="quote"><div class="meta">2026-05-27 · @LadaMalovaChat</div><div class="text">Апостол Павел (сидел в мамертинской тюрьме), Николай чудотворец (чалился за проповеди), святитель лука (на зоне в Архангельске), преподобный Максим грек, святитель Иларион (был паханом в соловецком лагере)</div><div class="roast-note">→ Теолог speedrun: от апостола Павла до «тор — это бублик».</div></div>
+<h3 style="color:var(--gold);margin:1.5rem 0 .5rem">💳 Метадон / narco-Wikipedia</h3>
+<div class="quote"><div class="meta">2025-11-15 · @LadaMalovaChat</div><div class="text">Хорошо хоть наркотики не употребляет</div><div class="roast-note">→ PhD по метадону без диплома — Wikipedia для наркоманов.</div></div>
+<div class="quote"><div class="meta">2025-11-15 · @LadaMalovaChat</div><div class="text">А почему не опиаты?</div><div class="roast-note">→ PhD по метадону без диплома — Wikipedia для наркоманов.</div></div>
+<div class="quote"><div class="meta">2025-11-16 · @LadaMalovaChat</div><div class="text">Тока ищи не внутривенного наркомана. И не опиушника</div><div class="roast-note">→ PhD по метадону без диплома — Wikipedia для наркоманов.</div></div>
+<div class="quote"><div class="meta">2025-11-17 · @LadaMalovaChat</div><div class="text">Может загранпаспорта ещё нет, 2 года будут копить средства на пошлину для загранпаспорта.
+Ну год для одной и год для другого.
+Например 
+Я точно не знаю</div><div class="roast-note">→ PhD по метадону без диплома — Wikipedia для наркоманов.</div></div>
+<div class="quote"><div class="meta">2025-11-17 · @LadaMalovaChat</div><div class="text">Насчёт &quot;медленно&quot; - это такой намек на наркотик метадон?</div><div class="roast-note">→ PhD по метадону без диплома — Wikipedia для наркоманов.</div></div>
+<div class="quote"><div class="meta">2025-11-19 · @LadaMalovaChat</div><div class="text">Соломку или кондитерский? А растворитель купил? И ангидрид?</div><div class="roast-note">→ PhD по метадону без диплома — Wikipedia для наркоманов.</div></div>
+<div class="quote"><div class="meta">2025-11-19 · @LadaMalovaChat</div><div class="text">Ну мак, маковая соломка. Ещё можно кондитерский купить - если хороший то пару пачек растворителем залить и на раз ширку приготовить😇</div><div class="roast-note">→ PhD по метадону без диплома — Wikipedia для наркоманов.</div></div>
+<div class="quote"><div class="meta">2025-12-04 · @LadaMalovaChat</div><div class="text">Может просто сэкономить на метадоне?</div><div class="roast-note">→ PhD по метадону без диплома — Wikipedia для наркоманов.</div></div>
+<div class="quote"><div class="meta">2025-12-04 · @LadaMalovaChat</div><div class="text">Ломка - или синдром отмены - это только у опиушников и только в определенных обстоятельствах. Разложение? Моральное или физическое?
+Если второе - то наркотики совсем не так опасны, как считается. Конечно, если колоть толченые таблетки с тальком, ну или неочищенный дезоморфин, то руки сгниют через пару месяцев. Но уже метадон - довольно чистая ве...</div><div class="roast-note">→ PhD по метадону без диплома — Wikipedia для наркоманов.</div></div>
+<div class="quote"><div class="meta">2025-12-04 · @LadaMalovaChat</div><div class="text">А теперь вспомним, что в большинстве стран мира метадон - это обычное лекарство. И люди, которые его употребляют (не вкалывают, а пьют) - вполне живут сколько угодно.</div><div class="roast-note">→ PhD по метадону без диплома — Wikipedia для наркоманов.</div></div>
+<div class="quote"><div class="meta">2025-12-04 · @LadaMalovaChat</div><div class="text">Вот когда торчат - обычно его колят. А метадон сильно вредит венам, что приводит как раз к опуханию рук и ног. (Героин, кстати, безопаснее в этом плане)</div><div class="roast-note">→ PhD по метадону без диплома — Wikipedia для наркоманов.</div></div>
+<div class="quote"><div class="meta">2025-12-31 · @LadaMalovaChat</div><div class="text">Сейчас она спиды не делает, да и раньше не сама делала. Она даже меф из конструктора скорей всего не сварит, так что просто перепродажей занимается.</div><div class="roast-note">→ PhD по метадону без диплома — Wikipedia для наркоманов.</div></div>
+<h3 style="color:var(--gold);margin:1.5rem 0 .5rem">🔍 Сливы / 2ch / аккаунты</h3>
+<div class="quote"><div class="meta">2025-06-02 · @LadaMalovaChat</div><div class="text">Это неизвестно наверняка. Может в маске анонимуса на каком нибудь малоизвестном сайте</div><div class="roast-note">→ Сам признался в сливе в «анонимный бар 2ch» и продолжает сидеть в чате.</div></div>
+<div class="quote"><div class="meta">2025-10-06 · @LadaMalovaChat</div><div class="text">Эээ, о чем ты? То, что я пересылал ваши комменты отсюда в канал &quot;анонимный бар 2ch&quot; - это вообще ничего не значит.</div><div class="roast-note">→ Сам признался в сливе в «анонимный бар 2ch» и продолжает сидеть в чате.</div></div>
+<div class="quote"><div class="meta">2025-10-07 · @LadaMalovaChat</div><div class="text">Кстати это идея. Ну, воровать скрины.</div><div class="roast-note">→ Сам признался в сливе в «анонимный бар 2ch» и продолжает сидеть в чате.</div></div>
+<div class="quote"><div class="meta">2025-10-08 · @LadaMalovaChat</div><div class="text">В жеке делают разные жековские дела, а том числе в числе услуг жека - есть деанон людей. Стоит в разных регионах по разному, но в среднем 70 рублей</div><div class="roast-note">→ Сам признался в сливе в «анонимный бар 2ch» и продолжает сидеть в чате.</div></div>
+<div class="quote"><div class="meta">2025-11-13 · @LadaMalovaChat</div><div class="text">Можете хотя бы пересылать посты из ее канала, а то многие у нее забанены и не могут насладиться глубиной и мудростью ее мыслей</div><div class="roast-note">→ Сам признался в сливе в «анонимный бар 2ch» и продолжает сидеть в чате.</div></div>
+<div class="quote"><div class="meta">2025-11-13 · @LadaMalovaChat</div><div class="text">Можно просто некоторые пересылать, чтобы иметь хоть какое-то представление. Впрочем, конечно, это ваше дело, я просто предложил.</div><div class="roast-note">→ Сам признался в сливе в «анонимный бар 2ch» и продолжает сидеть в чате.</div></div>
+<div class="quote"><div class="meta">2025-11-16 · @LadaMalovaChat</div><div class="text">Боишься что все увидят как тебя обидно называют? Всякие гадости которые ты даже не можешь заскринить? Понятно, логично</div><div class="roast-note">→ Сам признался в сливе в «анонимный бар 2ch» и продолжает сидеть в чате.</div></div>
+<div class="quote"><div class="meta">2025-11-23 · @LadaMalovaChat</div><div class="text">Кстати зачем тебе столько аккаунтов?</div><div class="roast-note">→ Сам признался в сливе в «анонимный бар 2ch» и продолжает сидеть в чате.</div></div>
+<div class="quote"><div class="meta">2025-12-08 · @LadaMalovaChat</div><div class="text">Она и так тут с фейка</div><div class="roast-note">→ Сам признался в сливе в «анонимный бар 2ch» и продолжает сидеть в чате.</div></div>
+<div class="quote"><div class="meta">2025-12-20 · @LadaMalovaChat</div><div class="text">Сказали что у когото куча фейков и он с них всех пишет. В итоге забанили меня и ещё кого-то</div><div class="roast-note">→ Сам признался в сливе в «анонимный бар 2ch» и продолжает сидеть в чате.</div></div>
+<div class="quote"><div class="meta">2025-12-20 · @LadaMalovaChat</div><div class="text">Да. Теперь мне никак не вбросить анонимный тезис в определенное комьюнити</div><div class="roast-note">→ Сам признался в сливе в «анонимный бар 2ch» и продолжает сидеть в чате.</div></div>
+<div class="quote"><div class="meta">2025-12-24 · @LadaMalovaChat</div><div class="text">От меня было много постов. Причем самых разных, люблю анонимно всякие гадости писать😇😇А потом админку забрали😢😰😭😭</div><div class="roast-note">→ Сам признался в сливе в «анонимный бар 2ch» и продолжает сидеть в чате.</div></div>
+<h3 style="color:var(--gold);margin:1.5rem 0 .5rem">🧠 IQ / «исторический факт»</h3>
+<div class="quote"><div class="meta">2025-10-30 · @LadaMalovaChat</div><div class="text">Ну инцест это конечно плохо, но только среди разнополых людей. Среди двух мужчин или двух женщин &quot;инцест&quot; не может привести к плохим последствиям, из-за которых он был запрещен и считался табу</div><div class="roast-note">→ IQ-исследование на 65137 человек — из головы, как и всё остальное.</div></div>
+<div class="quote"><div class="meta">2025-10-30 · @LadaMalovaChat</div><div class="text">Короче нашел,про арабов</div><div class="roast-note">→ IQ-исследование на 65137 человек — из головы, как и всё остальное.</div></div>
+<div class="quote"><div class="meta">2025-10-30 · @LadaMalovaChat</div><div class="text">Впрочем, сейчас успехи генетики и пренатальных исследований дают возможность избавится от порченного приплода заранее</div><div class="roast-note">→ IQ-исследование на 65137 человек — из головы, как и всё остальное.</div></div>
+<div class="quote"><div class="meta">2025-10-30 · @LadaMalovaChat</div><div class="text">В порно нет инцеста. Это актеры</div><div class="roast-note">→ IQ-исследование на 65137 человек — из головы, как и всё остальное.</div></div>
+<div class="quote"><div class="meta">2025-11-08 · @LadaMalovaChat</div><div class="text">А в какой одежде ты ходишь в цирк? В красных огромных башмаках, разноцветном парике и красном носе? Ну это было бы очень прикольно,сходить так на похороны
+🤡</div><div class="roast-note">→ IQ-исследование на 65137 человек — из головы, как и всё остальное.</div></div>
+<div class="quote"><div class="meta">2025-11-15 · @LadaMalovaChat</div><div class="text">Мостов и инфраструктурных сооружений с координатами и точками подхода/подлета?
+Это рискованное занятие. Я бы этим не стал заниматься.</div><div class="roast-note">→ IQ-исследование на 65137 человек — из головы, как и всё остальное.</div></div>
+<div class="quote"><div class="meta">2025-11-16 · @LadaMalovaChat</div><div class="text">Что значит ошиблась в браслете?
+Ты делаешь браслет?</div><div class="roast-note">→ IQ-исследование на 65137 человек — из головы, как и всё остальное.</div></div>
+<div class="quote"><div class="meta">2025-11-19 · @LadaMalovaChat</div><div class="text">На святой земле, исторической родине.</div><div class="roast-note">→ IQ-исследование на 65137 человек — из головы, как и всё остальное.</div></div>
+<div class="quote"><div class="meta">2025-11-23 · @LadaMalovaChat</div><div class="text">Это популярное имя в Великобритании. Согласно статистике, у тебя iq где-то 75-80, если ты на самом деле мухаммад</div><div class="roast-note">→ IQ-исследование на 65137 человек — из головы, как и всё остальное.</div></div>
+<div class="quote"><div class="meta">2025-11-29 · @LadaMalovaChat</div><div class="text">Главное чтобы не слишком возрастного. А то Юки может не поверить что этот 14летний школьник - его сын от Мишель. Впрочем, у наркоманов неизвестно что в голове</div><div class="roast-note">→ IQ-исследование на 65137 человек — из головы, как и всё остальное.</div></div>
+<div class="quote"><div class="meta">2025-12-08 · @LadaMalovaChat</div><div class="text">Не могут согласно уставу - основному учредительному документу, который определяет правовой статус, структуру управления, права и обязанности участников, порядок деятельности, распределения прибыли и ликвидации юридического лица. 
+И в этом уставе черным по белому написано - что его цель, как коммерческой организации - извлечение прибыли.
+ 
+Они бы...</div><div class="roast-note">→ IQ-исследование на 65137 человек — из головы, как и всё остальное.</div></div>
+<div class="quote"><div class="meta">2025-12-20 · @LadaMalovaChat</div><div class="text">То есть они с Берсой расстались? И до сих пор не помирились?</div><div class="roast-note">→ IQ-исследование на 65137 человек — из головы, как и всё остальное.</div></div>
+<h3 style="color:var(--gold);margin:1.5rem 0 .5rem">🏋️ Absurd / говно / фекал</h3>
+<div class="quote"><div class="meta">2025-11-24 · @LadaMalovaChat</div><div class="text">Ну может после фекального извержения подмывается, экономя на туалетной бумаге. Я не знаю..</div><div class="roast-note">→ Absurdist fiction уровня «трапик Ева в морге».</div></div>
+<div class="quote"><div class="meta">2025-12-31 · @LadaMalovaChat</div><div class="text">Бля, я как то раз попробовал имитированную (или структурированную, хз) икру, и понял, что лучше я в этот раз не куплю, чем буду такое говно есть.</div><div class="roast-note">→ Absurdist fiction уровня «трапик Ева в морге».</div></div>
+<div class="quote"><div class="meta">2026-01-12 · @LadaMalovaChat</div><div class="text">Давай так: ты будешь мне переводить деньги, а за это я тебя буду называть жирной шлюхой. Согласна?</div><div class="roast-note">→ Absurdist fiction уровня «трапик Ева в морге».</div></div>
+<div class="quote"><div class="meta">2026-01-15 · @LadaMalovaChat</div><div class="text">Блядь, я сейчас обосрусь от смеха</div><div class="roast-note">→ Absurdist fiction уровня «трапик Ева в морге».</div></div>
+<div class="quote"><div class="meta">2026-04-29 · @LadaMalovaChat</div><div class="text">Она бы не рискнула оставить блевоту, клоунов и говно</div><div class="roast-note">→ Absurdist fiction уровня «трапик Ева в морге».</div></div>
+<div class="quote"><div class="meta">2026-06-02 · @LadaMalovaChat</div><div class="text">А зачем он вкушает фекальные стоки и по утрам дерьмецом лакомится?</div><div class="roast-note">→ Absurdist fiction уровня «трапик Ева в морге».</div></div>
+<div class="quote"><div class="meta">2026-06-03 · @LadaMalovaChat</div><div class="text">15 лет при инфляции 10% - то дисконтируя 8000 к сегодняшней дате получаем 8000/1.1¹⁵≈8000/4.1≈ 1915 рублей, за которые Шушель можно снять сегодня чтобы выебать ее в анус и пизду</div><div class="roast-note">→ Absurdist fiction уровня «трапик Ева в морге».</div></div>
+<h3 style="color:var(--gold);margin:1.5rem 0 .5rem">☕ Wholesome glitch</h3>
+<div class="quote"><div class="meta">2025-08-18 · @LadaMalovaChat</div><div class="text">Клубника со льдом?</div><div class="roast-note">→ Wholesome glitch перед следующим «ненавижу пидорасов».</div></div>
+<div class="quote"><div class="meta">2025-10-06 · @LadaMalovaChat</div><div class="text">Это для других чатов</div><div class="roast-note">→ Wholesome glitch перед следующим «ненавижу пидорасов».</div></div>
+<div class="quote"><div class="meta">2025-10-06 · @LadaMalovaChat</div><div class="text">Милая кисонька</div><div class="roast-note">→ Wholesome glitch перед следующим «ненавижу пидорасов».</div></div>
+<div class="quote"><div class="meta">2025-10-17 · @LadaMalovaChat</div><div class="text">Хотел другую</div><div class="roast-note">→ Wholesome glitch перед следующим «ненавижу пидорасов».</div></div>
+<div class="quote"><div class="meta">2025-10-30 · @LadaMalovaChat</div><div class="text">А это уже социальные конструкты. Они могут быть в одном обществе одни, в другом другие. Но биологии тут нет</div><div class="roast-note">→ Wholesome glitch перед следующим «ненавижу пидорасов».</div></div>
+<div class="quote"><div class="meta">2025-10-31 · @LadaMalovaChat</div><div class="text">Милентий же трансвистит</div><div class="roast-note">→ Wholesome glitch перед следующим «ненавижу пидорасов».</div></div>
+<div class="quote"><div class="meta">2025-11-08 · @LadaMalovaChat</div><div class="text">Первый раз такое слышу. Спасибо за уточнение.</div><div class="roast-note">→ Wholesome glitch перед следующим «ненавижу пидорасов».</div></div>
+<div class="quote"><div class="meta">2025-11-16 · @LadaMalovaChat</div><div class="text">Может @ne_smotree ?
+С другой стороны у него прически вообще нет, он 🐸 лягушек 🐸</div><div class="roast-note">→ Wholesome glitch перед следующим «ненавижу пидорасов».</div></div>
+<div class="quote"><div class="meta">2025-11-20 · @LadaMalovaChat</div><div class="text">Ясно, спасибо</div><div class="roast-note">→ Wholesome glitch перед следующим «ненавижу пидорасов».</div></div>
+<div class="quote"><div class="meta">2025-11-20 · @LadaMalovaChat</div><div class="text">А, про этот я знаю. Лень ставит было. Но все равно спасибо</div><div class="roast-note">→ Wholesome glitch перед следующим «ненавижу пидорасов».</div></div>
+<div class="quote"><div class="meta">2025-11-29 · @LadaMalovaChat</div><div class="text">Спасибо, жёстко</div><div class="roast-note">→ Wholesome glitch перед следующим «ненавижу пидорасов».</div></div>
+<div class="quote"><div class="meta">2025-11-29 · @LadaMalovaChat</div><div class="text">Их два вообще-то. Один классический, другой по алии</div><div class="roast-note">→ Wholesome glitch перед следующим «ненавижу пидорасов».</div></div>
+<h3 style="color:var(--gold);margin:1.5rem 0 .5rem">🎭 Fanfic / copy-paste</h3>
+<div class="quote"><div class="meta">2026-05-21 · @LadaMalovaChat</div><div class="text">Срочно сбор на отпиливание ладе горба</div><div class="roast-note">→ Fanfic на 500 слов про Богдана и метадончик — Pulitzer не дали.</div></div>
+<h3 style="color:var(--gold);margin:1.5rem 0 .5rem">🎭 Мемы / English flex</h3>
+<div class="quote"><div class="meta">2025-11-16 · @LadaMalovaChat</div><div class="text">Roma traditoribus non premia</div><div class="roast-note">→ Copy-paste ZOV macro — brain.exe завис.</div></div>
+<div class="quote"><div class="meta">2025-11-17 · @LadaMalovaChat</div><div class="text">How much watch now?</div><div class="roast-note">→ Copy-paste ZOV macro — brain.exe завис.</div></div>
+<div class="quote"><div class="meta">2026-05-19 · @LadaMalovaChat</div><div class="text">Wir müssen die zukunft unserer weißen kinder bewahren.</div><div class="roast-note">→ Copy-paste ZOV macro — brain.exe завис.</div></div>
+<div class="quote"><div class="meta">2026-06-09 · @LadaMalovaChat</div><div class="text">/analysis_person</div><div class="roast-note">→ Copy-paste ZOV macro — brain.exe завис.</div></div>
+<h3 style="color:var(--gold);margin:1.5rem 0 .5rem">🗳️ «Демократия»</h3>
+<div class="quote"><div class="meta">2025-12-20 · @LadaMalovaChat</div><div class="text">У меня забрали там админку, я не могу писать туда</div><div class="roast-note">→ «Дайте админку» — демократия по-Recu.</div></div>
+<div class="quote"><div class="meta">2025-12-20 · @LadaMalovaChat</div><div class="text">Он не сможет у меня опять отобрать админку</div><div class="roast-note">→ «Дайте админку» — демократия по-Recu.</div></div>
+<div class="quote"><div class="meta">2025-12-24 · @LadaMalovaChat</div><div class="text">Не, не я. У меня отобрали админку там</div><div class="roast-note">→ «Дайте админку» — демократия по-Recu.</div></div>
+<div class="quote"><div class="meta">2026-01-15 · @LadaMalovaChat</div><div class="text">Дайте мне админку</div><div class="roast-note">→ «Дайте админку» — демократия по-Recu.</div></div>
+<div class="quote"><div class="meta">2026-05-01 · @LadaMalovaChat</div><div class="text">Не,у меня там админки нет</div><div class="roast-note">→ «Дайте админку» — демократия по-Recu.</div></div>
+<div class="quote"><div class="meta">2026-05-01 · @LadaMalovaChat</div><div class="text">Видишь - не могу.
+Или если у тебя есть админка - посмотри список, меня там в авторах нет</div><div class="roast-note">→ «Дайте админку» — демократия по-Recu.</div></div>
+<div class="quote"><div class="meta">2026-05-01 · @LadaMalovaChat</div><div class="text">У меня отобрали админку😭</div><div class="roast-note">→ «Дайте админку» — демократия по-Recu.</div></div>
+<div class="quote"><div class="meta">2026-05-09 · @LadaMalovaChat</div><div class="text">Не реплай мне шизоид</div><div class="roast-note">→ «Дайте админку» — демократия по-Recu.</div></div>
+<div class="quote"><div class="meta">2026-05-10 · @LadaMalovaChat</div><div class="text">Вот и не реплай мне</div><div class="roast-note">→ «Дайте админку» — демократия по-Recu.</div></div>
+<div class="quote"><div class="meta">2026-05-30 · @LadaMalovaChat</div><div class="text">А это почему?</div><div class="roast-note">→ «Дайте админку» — демократия по-Recu.</div></div>
+<div class="quote"><div class="meta">2026-06-03 · @LadaMalovaChat</div><div class="text">А ты мне дашь админку?</div><div class="roast-note">→ «Дайте админку» — демократия по-Recu.</div></div>
+<div class="quote"><div class="meta">2026-06-08 · @LadaMalovaChat</div><div class="text">Не реплай мне, шизоид</div><div class="roast-note">→ «Дайте админку» — демократия по-Recu.</div></div>
+<h3 style="color:var(--gold);margin:1.5rem 0 .5rem">🧠 Mic drops</h3>
+<div class="quote"><div class="meta">2026-01-10 · @LadaMalovaChat</div><div class="text">Если Б-га нет, то почему в результате бариогенеза не образовались магнитные монополи? Ведь Дирак доказал что без них не может быть квантования электрического заряда! Шах и мат, атеисты!</div><div class="roast-note">→ «Исторический факт» без источника, зато с уверенностью.</div></div>
+<div class="quote"><div class="meta">2026-01-15 · @LadaMalovaChat</div><div class="text">Если они не моются, то как же они продают бутылки с водой, которой мылись? Шах и мат, неверующий!</div><div class="roast-note">→ «Исторический факт» без источника, зато с уверенностью.</div></div>
+<h3 style="color:var(--gold);margin:1.5rem 0 .5rem">📎 Bonus archive</h3>
+
+</section>
+
+<section id="activity">
+<h2>📈 Активность</h2>
+<p style="color:var(--muted);margin-bottom:.5rem">По часам (UTC)</p>
+<div class="bar-chart">
+<div class="bar" style="height:30%" title="0:00 — 43"><span>0</span></div>
+<div class="bar" style="height:21%" title="1:00 — 30"><span>1</span></div>
+<div class="bar" style="height:4%" title="2:00 — 3"><span>2</span></div>
+<div class="bar" style="height:9%" title="3:00 — 13"><span>3</span></div>
+<div class="bar" style="height:4%" title="4:00 — 4"><span>4</span></div>
+<div class="bar" style="height:4%" title="5:00 — 2"><span>5</span></div>
+<div class="bar" style="height:18%" title="6:00 — 26"><span>6</span></div>
+<div class="bar" style="height:5%" title="7:00 — 8"><span>7</span></div>
+<div class="bar" style="height:20%" title="8:00 — 29"><span>8</span></div>
+<div class="bar" style="height:57%" title="9:00 — 80"><span>9</span></div>
+<div class="bar" style="height:68%" title="10:00 — 95"><span>10</span></div>
+<div class="bar" style="height:41%" title="11:00 — 58"><span>11</span></div>
+<div class="bar" style="height:50%" title="12:00 — 70"><span>12</span></div>
+<div class="bar" style="height:62%" title="13:00 — 87"><span>13</span></div>
+<div class="bar" style="height:80%" title="14:00 — 112"><span>14</span></div>
+<div class="bar" style="height:100%" title="15:00 — 139"><span>15</span></div>
+<div class="bar" style="height:79%" title="16:00 — 110"><span>16</span></div>
+<div class="bar" style="height:80%" title="17:00 — 112"><span>17</span></div>
+<div class="bar" style="height:89%" title="18:00 — 125"><span>18</span></div>
+<div class="bar" style="height:66%" title="19:00 — 93"><span>19</span></div>
+<div class="bar" style="height:28%" title="20:00 — 40"><span>20</span></div>
+<div class="bar" style="height:25%" title="21:00 — 36"><span>21</span></div>
+<div class="bar" style="height:45%" title="22:00 — 63"><span>22</span></div>
+<div class="bar" style="height:46%" title="23:00 — 64"><span>23</span></div>
+</div><p style="color:var(--muted);margin:1rem 0 .5rem">По дням недели</p><div class="bar-chart">
+<div class="bar" style="height:61%" title="Mon — 208"><span>Пн</span></div>
+<div class="bar" style="height:64%" title="Tue — 217"><span>Вт</span></div>
+<div class="bar" style="height:45%" title="Wed — 153"><span>Ср</span></div>
+<div class="bar" style="height:57%" title="Thu — 194"><span>Чт</span></div>
+<div class="bar" style="height:40%" title="Fri — 136"><span>Пт</span></div>
+<div class="bar" style="height:100%" title="Sat — 337"><span>Сб</span></div>
+<div class="bar" style="height:58%" title="Sun — 197"><span>Вс</span></div>
+
+</div>
+</section>
+
+<section id="cringe">
+<h2>📊 Рейтинг кринжа</h2>
+<div class="cringe-bar"><div class="label"><span>Лада-obsession</span><span>94%</span></div><div class="track"><div class="fill" style="width:94%"></div></div></div>
+<div class="cringe-bar"><div class="label"><span>Trap cognitive dissonance</span><span>91%</span></div><div class="track"><div class="fill" style="width:91%"></div></div></div>
+<div class="cringe-bar"><div class="label"><span>Nemesis MMO</span><span>88%</span></div><div class="track"><div class="fill" style="width:88%"></div></div></div>
+<div class="cringe-bar"><div class="label"><span>2ch snitch energy</span><span>85%</span></div><div class="track"><div class="fill" style="width:85%"></div></div></div>
+<div class="cringe-bar"><div class="label"><span>Narco-Wikipedia</span><span>82%</span></div><div class="track"><div class="fill" style="width:82%"></div></div></div>
+<div class="cringe-bar"><div class="label"><span>ZOV copypasta</span><span>79%</span></div><div class="track"><div class="fill" style="width:79%"></div></div></div>
+<div class="cringe-bar"><div class="label"><span>IQ fanfiction</span><span>76%</span></div><div class="track"><div class="fill" style="width:76%"></div></div></div>
+<div class="cringe-bar"><div class="label"><span>Reply spam</span><span>73%</span></div><div class="track"><div class="fill" style="width:73%"></div></div></div>
+
+</section>
+
+<section id="verdict">
+<h2>⚰️ Финальный вердict</h2>
+<div class="verdict">
+<p><strong>Recu (@Skitsogma)</strong> — это не «участник чата Lada Malova». Это one-man content pipeline: fandom ERP, narco-consulting, 2ch forwarding, и holy war с «человеком аккаунтом старым говноедом двачerом dart vukoslav» — всё на одном аккаунте, 87% replies, 66 символов средней длины и zero self-awareness.</p>
+<p>Он пересылает ваши сообщения в анонимный бар, потом обижается, что его сливают. Называет себя православным патриотом, потом постит ZOV ASCII-art размером с рoman. Говорит «я натурал», потом «хочу лизать трапика». Это не противоречия — это operating system.</p>
+<p>1442 сообщения в одном чате за год — и последнее буквально сегодня: full nemesis title card. Карьерная дуга завершена. Следующий сезон: «полный экспорт мог бы быть хуже» — и мы все это знаем.</p>
+<p style="color:var(--fire);font-size:1.1rem"><strong>Killer line:</strong> Клавиатура знает «человек аккаунт старый говноед двачer дарт vukoslav» наизусть — а Recu всё ещё удивляется, что его называют шизоидом.</p>
+<p style="margin-top:1rem;font-style:italic;color:var(--muted)"><strong>P.S.</strong> Recu ответит на это досье реплаем «не реплай мне шизоид», перешлёт скрин в anonus2ch с подписью «это вообще ничего не значит», и спросит у ближайшего трапа «а ты трап?» — потому что другого сценария у него нет.</p>
+</div>
+</section>
+
+<footer>
+<p>Источник: @LadaMalovaChat · user @Skitsogma (ID 7434487341) · 1442 text messages · 2025-06-02 — 2026-06-09</p>
+<p>Данные: dump_user_messages.py (Telethon). Полный экспорт аккаунта не предоставлен — прожарка могла быть жёстче.</p>
+<p style="margin-top:.5rem">Generated by telegram-landing skill · {len(all_quotes)}+ quotes analyzed</p>
+</footer>
+</body>
+</html>
